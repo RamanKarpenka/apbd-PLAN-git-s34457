@@ -3,7 +3,7 @@
 ## Krok 1 — Nowy projekt w Rider
 - ASP.NET Core Web API, .NET 8, Use Controllers, bez OpenAPI
 - Usunąć: `WeatherForecast.cs` i `Controllers/WeatherForecastController.cs`
-- NuGet: `Microsoft.Data.SqlClient` + `Swashbuckle.AspNetCore`
+- NuGet: `Microsoft.Data.SqlClient` + `Swagger UI`
 - Utworzyć foldery: `DTOs`, `Services`, `Exceptions`
 
 ---
